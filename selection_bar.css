@@ -1,0 +1,16 @@
+.selection_bar {
+    display: flexbox;
+    background-color: black;
+    text-align: center;
+    justify-content: left;
+}
+.selection_bar > a {
+    color: white;
+    padding: 10px;
+    margin: 5px;
+}
+.desc {
+    margin: 2px;
+    padding: 20px;
+    color: white;
+}
